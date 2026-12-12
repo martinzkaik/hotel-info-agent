@@ -4,6 +4,7 @@ Agente virtual de atendimento para hotel criado no **Azure AI Foundry**. Ele res
 
 ## 📁 Estrutura do Projeto
 * `/src` — Código Python do agente
+* `/docs` — Arquitetura e documentação da API
 * `/tests` — Cenários de teste e validação das respostas do agente
 
 ## ⚙️ Como Configurar e Instalar
